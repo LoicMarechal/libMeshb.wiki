@@ -24,7 +24,7 @@ test_libmeshb_sol
 The best way is to start from one of the sample code and modify it to suit your needs.  
 First read the section 2 (Quick-start) in the [documentation](https://github.com/LoicMarechal/libMeshb/blob/master/Documentation/libMeshb7.pdf).
 
-After your done, select an example to start from. The most basic one to start from are:  
+After your done, select an example to start from. The most basic one to start from is:  
 test_libmeshb.c or test_libmeshb.f  
 depending on your favorite programing language.
 
